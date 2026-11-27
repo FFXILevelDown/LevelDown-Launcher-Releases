@@ -118,6 +118,7 @@ Settings → **Uninstall Level Down Launcher…**, or Windows Settings → Apps.
 
 - Only download the launcher from **this page**.
 - The launcher only downloads game files from Level Down's own file host, and checks every file against a list signed by the Level Down team before using it. A changed or damaged file is never used.
+- Launcher updates are signed by the Level Down team too. The launcher checks that signature before installing an update, and never installs one that isn't signed.
 - With **Remember me on this PC** ticked, your password is saved encrypted by Windows, readable only by your Windows user. Without it, nothing is saved. **Forget all accounts on this PC** (Settings) removes them all.
 - No one from Level Down will ever ask for your password.
 
